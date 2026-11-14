@@ -1,0 +1,1 @@
+This wiki is generated from the documentation in the [repository](https://github.com/amirhrahimi/risk-desk) by `build/publish-wiki.ps1`. Changes made here are overwritten: to correct a page, edit its source file and open a pull request ([CONTRIBUTING.md](https://github.com/amirhrahimi/risk-desk/blob/main/CONTRIBUTING.md)).
